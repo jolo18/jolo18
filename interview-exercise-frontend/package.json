@@ -1,0 +1,12 @@
+{
+  "name": "workshop-booking-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small practice web app for a UI test automation exercise",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

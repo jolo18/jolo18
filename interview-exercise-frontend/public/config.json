@@ -1,0 +1,9 @@
+{
+  "maxSeatsPerBooking": 5,
+  "labels": {
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "book": "Book",
+    "confirmBooking": "Confirm booking"
+  }
+}
